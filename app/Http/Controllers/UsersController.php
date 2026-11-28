@@ -6,14 +6,11 @@ use App\Models\User;
 
 class UsersController extends Controller
 {
-    private $user;
-
     /**
      * Instantiate a new UserController instance.
      */
-    public function __construct(User $user)
+    public function __construct(private User $user)
     {
-        $this->user = $user;
     }
 
     public function getVersion() 
